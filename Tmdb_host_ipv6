@@ -1,65 +1,65 @@
 # Tmdb Hosts Start
-2600:9000:24bb:4a00:10:db24:6940:93a1              tmdb.org
-2600:9000:201e:5600:10:fb02:4000:93a1              api.tmdb.org
-2600:9000:204d:8600:5:da10:7440:93a1               files.tmdb.org
-2600:9000:21dd:8000:e:5373:440:93a1                themoviedb.org
-2600:9000:25f0:5600:c:174a:c400:93a1               api.themoviedb.org
-2600:9000:21dd:ca00:e:5373:440:93a1                www.themoviedb.org
-2600:9000:211f:ac00:16:e4a1:eb00:93a1              auth.themoviedb.org
-2400:52e0:1a01::899:1                              image.tmdb.org
-2400:52e0:1a01::994:1                              images.tmdb.org
-2600:9000:25f0:7000:1d:d7f6:39d6:dba1              ia.media-imdb.com
-2600:9000:25f1:e600:1d:d7f6:39d6:dba1              ia.media-imdb.com
-2a04:4e42:400::272                                 f.media-amazon.com
-2606:4700:20::ac43:4a92                            images.fanart.tv
-2606:4700:20::ac43:4a92                            fanart.tv
-2606:4700:10::6814:e50                             api.trakt.tv
+2600:9000:24bb:1000:10:db24:6940:93a1              tmdb.org
+2600:9000:201e:3a00:10:fb02:4000:93a1              api.tmdb.org
+2600:9000:204d:b400:5:da10:7440:93a1               files.tmdb.org
+2600:9000:21dd:7c00:e:5373:440:93a1                themoviedb.org
+2600:9000:25f0:2400:c:174a:c400:93a1               api.themoviedb.org
+2600:9000:21dd:b000:e:5373:440:93a1                www.themoviedb.org
+2600:9000:211f:200:16:e4a1:eb00:93a1               auth.themoviedb.org
+2400:52e0:1a01::1001:1                             image.tmdb.org
+2400:52e0:1a01::986:1                              images.tmdb.org
+2600:9000:201e:1600:1d:d7f6:39d6:dba1              ia.media-imdb.com
+2600:9000:201e:1600:1d:d7f6:39d6:dba1              ia.media-imdb.com
+2a04:4e42:600::272                                 f.media-amazon.com
+2606:4700:20::681a:d7e                             images.fanart.tv
+2606:4700:20::681a:c7e                             fanart.tv
+2606:4700:10::6814:d50                             api.trakt.tv
 2606:4700:10::6814:e50                             trakt.tv
-# Update time: 2026-12-15T04:20:27+08:00
+# Update time: 2026-12-16T08:00:49+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/cnwikee/CheckTMDB
 # Tmdb Hosts End
 
 # fetch-github-hosts begin
-140.82.112.26               alive.github.com
+140.82.112.25               alive.github.com
 140.82.112.25               live.github.com
-185.199.111.215             github.githubassets.com
-140.82.112.22               central.github.com
-185.199.109.133             desktop.githubusercontent.com
+185.199.110.215             github.githubassets.com
+140.82.114.22               central.github.com
+185.199.110.133             desktop.githubusercontent.com
 185.199.109.133             camo.githubusercontent.com
-185.199.109.133             github.map.fastly.net
+185.199.108.133             github.map.fastly.net
 140.248.165.194             github.global.ssl.fastly.net
-20.6.7.17                   gist.github.com
+57.155.223.240              gist.github.com
 185.199.108.153             github.io
-20.247.166.64               github.com
-185.199.108.105             github.blog
+20.6.7.17                   github.com
+185.199.110.105             github.blog
 20.205.243.168              api.github.com
-185.199.108.133             raw.githubusercontent.com
-185.199.111.133             user-images.githubusercontent.com
-185.199.109.133             favicons.githubusercontent.com
-185.199.110.133             avatars5.githubusercontent.com
-185.199.111.133             avatars4.githubusercontent.com
-185.199.109.133             avatars3.githubusercontent.com
+185.199.110.133             raw.githubusercontent.com
+185.199.109.133             user-images.githubusercontent.com
+185.199.111.133             favicons.githubusercontent.com
+185.199.109.133             avatars5.githubusercontent.com
+185.199.108.133             avatars4.githubusercontent.com
+185.199.108.133             avatars3.githubusercontent.com
 185.199.109.133             avatars2.githubusercontent.com
 185.199.108.133             avatars1.githubusercontent.com
-185.199.109.133             avatars0.githubusercontent.com
-185.199.111.133             avatars.githubusercontent.com
-20.6.7.16                   codeload.github.com
-52.217.67.88                github-cloud.s3.amazonaws.com
-52.217.224.226              github-com.s3.amazonaws.com
-52.217.133.194              github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.207.31                github-production-user-asset-6210df.s3.amazonaws.com
-16.15.212.38                github-production-repository-file-5c1aeb.s3.amazonaws.com
-185.199.109.153             githubstatus.com
-140.82.112.17               github.community
+185.199.111.133             avatars0.githubusercontent.com
+185.199.108.133             avatars.githubusercontent.com
+57.155.223.241              codeload.github.com
+16.15.252.178               github-cloud.s3.amazonaws.com
+16.15.244.83                github-com.s3.amazonaws.com
+16.182.17.90                github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.199.55                github-production-user-asset-6210df.s3.amazonaws.com
+16.15.252.46                github-production-repository-file-5c1aeb.s3.amazonaws.com
+185.199.110.153             githubstatus.com
+140.82.112.18               github.community
 20.43.185.14                github.dev
-140.82.112.22               collector.github.com
+140.82.114.22               collector.github.com
 13.107.42.16                pipelines.actions.githubusercontent.com
 185.199.111.133             media.githubusercontent.com
-185.199.109.133             cloud.githubusercontent.com
-185.199.111.133             objects.githubusercontent.com
-# last fetch time: 2026-12-15 04:17:52
+185.199.111.133             cloud.githubusercontent.com
+185.199.110.133             objects.githubusercontent.com
+# last fetch time: 2026-12-16 07:17:52
 # update url: https://hosts.gitcdn.top/hosts.txt
 # fetch-github-hosts end
 
